@@ -1,0 +1,11 @@
+*.log
+*.exe
+*.dll
+*.msix
+*.msixbundle
+*.bak
+*.orig
+*.patched
+AppDataBackup/
+staging-*/
+__pycache__/
